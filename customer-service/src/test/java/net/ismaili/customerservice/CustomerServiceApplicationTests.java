@@ -1,4 +1,4 @@
-package org.example.customerservice;
+package net.ismaili.customerservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

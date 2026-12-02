@@ -1,4 +1,4 @@
-package org.example.ebankmsapp;
+package net.ismaili.ebankmsapp;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
