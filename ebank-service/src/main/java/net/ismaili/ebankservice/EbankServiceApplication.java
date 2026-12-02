@@ -5,9 +5,11 @@ import net.ismaili.ebankservice.service.EbankService;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
 import org.springframework.context.annotation.Bean;
 
 @SpringBootApplication
+@EnableFeignClients
 public class EbankServiceApplication {
 
     public static void main(String[] args) {
@@ -16,7 +18,7 @@ public class EbankServiceApplication {
 @Bean
     CommandLineRunner commandLineRunner(EbankService ebankService ){
         return args -> {
-            for (int i = 0; i <= 3; i++) {
+            for (int i = 1; i <= 3; i++) {
                 for (int j = 0; j < 5; j++) {
                     ebankService.save(BankAccount.builder()
                                     .type(Math.random()>0.5? "CURRENT-ACCOUNT":"SAVINGS-ACCOUNT")
