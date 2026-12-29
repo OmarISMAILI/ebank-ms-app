@@ -31,13 +31,21 @@
 par ID
 ![img_10.png](img_10.png)
 
-### &emsp;2) Développement du microservice Gateway-Service
-#### &emsp;&emsp;&emsp;2.1 Routage statique
+### &emsp;3) Développement du microservice Gateway-Service
+#### &emsp;&emsp;&emsp;3.1 Routage statique
 ![img_13.png](img_13.png)
-#### &emsp;&emsp;&emsp;2.2 Configuration application.propreties
+#### &emsp;&emsp;&emsp;3.2 Configuration application.propreties
 ![img_14.png](img_14.png)
 #### &emsp;&emsp;&emsp;2.1 Test du routage statique
 Ebank-Service
 ![img_15.png](img_15.png)
 Customer-Service
 ![img_16.png](img_16.png)
+### &emsp;4) Développement du microservice Discovery-Service
+#### &emsp;&emsp;&emsp;4.1 activation du serveur
+![img_17.png](img_17.png)
+#### &emsp;&emsp;&emsp;4.1 Configuration Application Propreties
+![img_18.png](img_18.png)
+#### &emsp;&emsp;&emsp;4.2 le test
+![img_19.png](img_19.png)
+
