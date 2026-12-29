@@ -48,4 +48,13 @@ Customer-Service
 ![img_18.png](img_18.png)
 #### &emsp;&emsp;&emsp;4.2 le test
 ![img_19.png](img_19.png)
-
+### &emsp;5) OpenFeign
+#### &emsp;&emsp;&emsp;5.1 CustomerRestClient
+![img_20.png](img_20.png)
+#### &emsp;&emsp;&emsp;5.2 Configuration du système de routage de manière dynamique
+![img_21.png](img_21.png)
+#### &emsp;&emsp;&emsp;5.3 Test du routage dynamique
+Ebank-Service
+![img_22.png](img_22.png)
+Customer-Service
+![img_23.png](img_23.png)
