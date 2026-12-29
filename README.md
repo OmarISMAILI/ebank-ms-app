@@ -60,5 +60,5 @@ Customer-Service
 ![img_23.png](img_23.png)
 #### &emsp;&emsp;&emsp;5.4 Communication synchrone de Ebank-Service vers Customer-Service avec OpenFeign
 ![img_24.png](img_24.png)
-#### &emsp;&emsp;&emsp;5.4 Test de communication
+#### &emsp;&emsp;&emsp;5.5 Test de communication
 ![img_25.png](img_25.png)
