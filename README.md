@@ -1,13 +1,28 @@
 # ebank-ms-app
 ## Partie 1
 ### &emsp;1) Développement du microservice Customer-Service
-#### &emsp;&emsp;&emsp;a) Class Customer
-![img.png](Screenshots/img.png)
-#### &emsp;&emsp;&emsp;b) Customer Repository
-![img_1.png](Screenshots/img_1.png)
-#### &emsp;&emsp;&emsp;c) Customer Service
-![img_2.png](Screenshots/img_2.png)
-#### &emsp;&emsp;&emsp;d) Customer Rest Controller
-![img_3.png](Screenshots/img_3.png)
-#### &emsp;&emsp;&emsp;e) Le test
-![img_4.png](Screenshots/img_4.png)
+#### &emsp;&emsp;&emsp;1.1) Class Customer
+![img.png](img.png)
+#### &emsp;&emsp;&emsp;1.2) Customer Repository
+![img_1.png](img_1.png)
+#### &emsp;&emsp;&emsp;1.3) Customer Service
+![img_2.png](img_2.png)
+#### &emsp;&emsp;&emsp;1.4) Customer Rest Controller
+![img_3.png](img_3.png)
+#### &emsp;&emsp;&emsp;1.5) Le test
+![img_4.png](img_4.png)
+
+### &emsp;2) Développement du microservice Ebank-Service
+#### &emsp;&emsp;&emsp;2.1) Class BankAccount
+
+![img_5.png](img_5.png)
+#### &emsp;&emsp;&emsp;2.2) BankAccountRepository
+![img_6.png](img_6.png)
+#### &emsp;&emsp;&emsp;2.3) EbankService
+![img_7.png](img_7.png)
+#### &emsp;&emsp;&emsp;2.4) EbankRestController
+![img_8.png](img_8.png)
+#### &emsp;&emsp;&emsp;2.5) Le test
+![img_9.png](img_9.png)
+par ID
+![img_10.png](img_10.png)
