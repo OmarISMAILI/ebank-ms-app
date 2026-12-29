@@ -62,3 +62,8 @@ Customer-Service
 ![img_24.png](img_24.png)
 #### &emsp;&emsp;&emsp;5.5 Test de communication
 ![img_25.png](img_25.png)
+### &emsp;6) Resillience4J Circuit Breaker
+#### &emsp;&emsp;&emsp;6.1 Tolérance aux pannes avec @CircuitBreaker et client par défaut
+![img_26.png](img_26.png)
+#### &emsp;&emsp;&emsp;6.2 Test du client par défaut
+![img_27.png](img_27.png)
