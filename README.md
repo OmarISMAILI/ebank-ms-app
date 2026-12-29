@@ -9,7 +9,9 @@
 ![img_2.png](img_2.png)
 #### &emsp;&emsp;&emsp;1.4) Customer Rest Controller
 ![img_3.png](img_3.png)
-#### &emsp;&emsp;&emsp;1.5) Le test
+#### &emsp;&emsp;&emsp;1.5) Configuration Application Propreties
+![img_11.png](img_11.png)
+#### &emsp;&emsp;&emsp;1.6) Le test
 ![img_4.png](img_4.png)
 
 ### &emsp;2) Développement du microservice Ebank-Service
@@ -22,7 +24,20 @@
 ![img_7.png](img_7.png)
 #### &emsp;&emsp;&emsp;2.4) EbankRestController
 ![img_8.png](img_8.png)
-#### &emsp;&emsp;&emsp;2.5) Le test
+#### &emsp;&emsp;&emsp;2.5) Configuration Application Propreties
+![img_12.png](img_12.png)
+#### &emsp;&emsp;&emsp;2.6) Le test
 ![img_9.png](img_9.png)
 par ID
 ![img_10.png](img_10.png)
+
+### &emsp;2) Développement du microservice Gateway-Service
+#### &emsp;&emsp;&emsp;2.1 Routage statique
+![img_13.png](img_13.png)
+#### &emsp;&emsp;&emsp;2.2 Configuration application.propreties
+![img_14.png](img_14.png)
+#### &emsp;&emsp;&emsp;2.1 Test du routage statique
+Ebank-Service
+![img_15.png](img_15.png)
+Customer-Service
+![img_16.png](img_16.png)
