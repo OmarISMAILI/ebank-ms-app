@@ -238,3 +238,45 @@ le conflit de dépendances avec Telegram.
 #### &emsp;&emsp;&emsp;5.8 Test de la gestion des erreurs
 ![img_92.png](img_92.png)
 
+### &emsp;6) Interface Chatbot
+#### &emsp;&emsp;&emsp;6.1 Création du composant BotUi
+![img_93.png](img_93.png)
+
+#### &emsp;&emsp;&emsp;6.2 Configuration du routage et de la navigation
+![img_94.png](img_94.png)
+
+#### &emsp;&emsp;&emsp;6.3 Création de l'interface du chatbot
+![img_96.png](img_96.png)
+
+#### &emsp;&emsp;&emsp;6.4 Communication avec l'agent IA via la Gateway
+![img_97.png](img_97.png)
+
+#### &emsp;&emsp;&emsp;6.5 Installation et configuration de ngx-markdown
+![img_99.png](img_99.png)
+
+#### &emsp;&emsp;&emsp;6.6 Formatage des réponses avec ngx-markdown
+![img_100.png](img_100.png)
+
+
+#### &emsp;&emsp;&emsp;6.7 Test du chatbot
+![img_98.png](img_98.png)
+![img_101.png](img_101.png)
+![img_102.png](img_102.png)
+![img_103.png](img_103.png)
+
+#### &emsp;&emsp;&emsp;6.8 Gestion du chargement avec Spinner
+![img_104.png](img_104.png)
+
+![img_105.png](img_105.png)
+
+![img_106.png](img_106.png)
+
+
+#### &emsp;&emsp;&emsp;6.9 Mise en place du streaming côté backend
+![img_107.png](img_107.png)
+![img_108.png](img_108.png)
+#### &emsp;&emsp;&emsp;6.10 Intégration du streaming côté frontend
+![img_110.png](img_110.png)
+![img_111.png](img_111.png)
+#### &emsp;&emsp;&emsp;6.11 Test du streaming
+![img_112.png](img_112.png)

@@ -7,6 +7,7 @@ import org.springframework.ai.chat.client.advisor.api.MemoryAdvisor;
 import org.springframework.ai.chat.memory.ChatMemory;
 import org.springframework.ai.tool.ToolCallbackProvider;
 import org.springframework.stereotype.Service;
+import reactor.core.publisher.Flux;
 
 @Service
 public class EbankAIAgent {
@@ -31,6 +32,12 @@ public class EbankAIAgent {
         return chatClient.prompt(query)
                 .advisors(a->a.param(MemoryAdvisor.CONVERSATION_ID, conversationId))
                 .call()
+                .content();
+    }
+    public Flux<String> chatStream(String query, String conversationId){
+        return chatClient.prompt(query)
+                .advisors(a->a.param(MemoryAdvisor.CONVERSATION_ID, conversationId))
+                .stream()
                 .content();
     }
 }
