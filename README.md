@@ -211,3 +211,30 @@ le conflit de dépendances avec Telegram.
 
 #### &emsp;&emsp;&emsp;4.7 Test du chargement
 ![img_84.png](img_84.png)
+
+### &emsp;5) Consultation des clients
+
+#### &emsp;&emsp;&emsp;5.1 Création du composant Customers
+![img_85.png](img_85.png)
+
+#### &emsp;&emsp;&emsp;5.2 Configuration du routage et de la navigation
+![img_86.png](img_86.png)
+
+#### &emsp;&emsp;&emsp;5.3 Création du modèle Customer et gestion des états de la requête
+![img_87.png](img_87.png)
+
+#### &emsp;&emsp;&emsp;5.4 Récupération des clients avec HttpClient et gestion des erreurs avec RxJS
+![img_88.png](img_88.png)
+
+#### &emsp;&emsp;&emsp;5.5 Affichage des clients avec AsyncPipe
+![img_89.png](img_89.png)
+
+#### &emsp;&emsp;&emsp;5.6 Test de l'affichage des clients
+![img_90.png](img_90.png)
+
+#### &emsp;&emsp;&emsp;5.7 Test du chargement
+![img_91.png](img_91.png)
+
+#### &emsp;&emsp;&emsp;5.8 Test de la gestion des erreurs
+![img_92.png](img_92.png)
+
