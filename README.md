@@ -123,7 +123,7 @@ saveBankAccount
 ![img_50.png](img_50.png)
 
 ### &emsp;3) Intégration de l'agent IA avec Discord
-#### &emsp;&emsp;&emsp;3.1 Création et configuration du bot Discord
+#### &emsp;&emsp;&emsp;3.1 Création de DiscordBot
 ![img_52.png](img_52.png)
 
 Configuration du token dans application.properties
@@ -135,3 +135,15 @@ HttpSession par un identifiant de conversation de type String.
 
 #### &emsp;&emsp;&emsp;3.3 Test du bot Discord
 ![img_51.png](img_51.png)
+
+### &emsp;4) Intégration de l'agent IA avec Telegram
+#### &emsp;&emsp;&emsp;4.1 Création de TelegramBot
+![img_57.png](img_57.png)
+![img_58.png](img_58.png)
+![img_59.png](img_59.png)
+#### &emsp;&emsp;&emsp;4.2 Résolution du conflit entre Telegram et Eureka
+Désactivation de Jersey dans le client Eureka afin de résoudre
+le conflit de dépendances avec Telegram.
+![img_56.png](img_56.png)
+#### &emsp;&emsp;&emsp;4.3 Test du bot Telegram
+![img_55.png](img_55.png)
