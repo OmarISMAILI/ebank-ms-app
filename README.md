@@ -74,3 +74,7 @@ Customer-Service
 ![img_29.png](img_29.png)
 #### &emsp;&emsp;&emsp;1.2 EbankChatBotController
 ![img_30.png](img_30.png)
+#### &emsp;&emsp;&emsp;1.2 Gestion de la mémoire conversationnelle de l'agent IA (ChatMemory)
+![img_31.png](img_31.png)
+#### &emsp;&emsp;&emsp;1.3 Test de la mémoire 
+![img_32.png](img_32.png)
