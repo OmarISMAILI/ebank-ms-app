@@ -110,7 +110,7 @@ Test avec un prompt hors contexte
 
 Test avec un prompt dans le contexte
 ![img_45.png](img_45.png)
-#### &emsp;&emsp;&emsp;2.1 Rendre ebank-service accessible via MCP
+#### &emsp;&emsp;&emsp;2.4 Rendre ebank-service accessible via MCP
 ![img_47.png](img_47.png)
 
 getAllBankAccounts
@@ -118,3 +118,6 @@ getAllBankAccounts
 
 saveBankAccount
 ![img_49.png](img_49.png)
+
+#### &emsp;&emsp;&emsp;2.5 Exposer le chatbot via la Gateway
+![img_50.png](img_50.png)
