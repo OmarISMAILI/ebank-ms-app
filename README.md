@@ -158,6 +158,7 @@ le conflit de dépendances avec Telegram.
 `npm install bootstrap bootstrap-icons`
 
 `ng serve`
+
 ![img_61.png](img_61.png)
 #### &emsp;&emsp;&emsp;1.2 Installation et configuration de Bootstrap et Bootstrap Icons
 ![img_62.png](img_62.png)
@@ -166,3 +167,47 @@ le conflit de dépendances avec Telegram.
 ![img_65.png](img_65.png)
 ![img_64.png](img_64.png)
 
+### &emsp;2) Création des composants et configuration du routage
+
+#### &emsp;&emsp;&emsp;2.1 Création du composant Accounts
+![img_68.png](img_68.png)
+
+#### &emsp;&emsp;&emsp;2.2 Configuration des routes
+![img_67.png](img_67.png)
+#### &emsp;&emsp;&emsp;2.3 Configuration de la navigation avec RouterLink et RouterOutlet
+![img_70.png](img_70.png)
+### &emsp;3) Consultation des comptes bancaires
+#### &emsp;&emsp;&emsp;3.1 Configuration du CORS au niveau de la Gateway
+![img_71.png](img_71.png)
+#### &emsp;&emsp;&emsp;3.2 Création du modèle Account et gestion des états de la requête
+![img_72.png](img_72.png)
+#### &emsp;&emsp;&emsp;3.3 Récupération des comptes bancaires avec HttpClient et gestion des erreurs avec RxJS
+![img_73.png](img_73.png)
+#### &emsp;&emsp;&emsp;3.4 Affichage des comptes bancaires avec AsyncPipe
+![img_74.png](img_74.png)
+#### &emsp;&emsp;&emsp;3.5 Test de l'affichage des comptes bancaires
+![img_75.png](img_75.png)
+#### &emsp;&emsp;&emsp;3.6 Gestion d'erreur
+![img_76.png](img_76.png)
+![img_77.png](img_77.png)
+### &emsp;4) Loading Service
+#### &emsp;&emsp;&emsp;4.1 Creation du LoadingService
+![img_78.png](img_78.png)
+
+#### &emsp;&emsp;&emsp;4.2 Gestion du chargement avec les Signals
+![img_79.png](img_79.png)
+
+#### &emsp;&emsp;&emsp;4.3 Création de l'intercepteur HTTP
+![img_80.png](img_80.png)
+
+#### &emsp;&emsp;&emsp;4.4 Implémentation de l'intercepteur HTTP
+![img_81.png](img_81.png)
+
+#### &emsp;&emsp;&emsp;4.4 Ajout du Spinner Bootstrap
+![img_82.png](img_82.png)
+
+#### &emsp;&emsp;&emsp;4.6 Enregistrement de l'intercepteur dans app.config.ts
+![img_83.png](img_83.png)
+
+#### &emsp;&emsp;&emsp;4.7 Test du chargement
+![img_84.png](img_84.png)
