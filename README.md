@@ -147,3 +147,22 @@ le conflit de dépendances avec Telegram.
 ![img_56.png](img_56.png)
 #### &emsp;&emsp;&emsp;4.3 Test du bot Telegram
 ![img_55.png](img_55.png)
+
+## Partie 3
+### &emsp;1) Création et configuration du projet Angular
+#### &emsp;&emsp;&emsp;1.1 Création du projet Angular
+`ng new angular-front`
+
+`cd angular-front`
+
+`npm install bootstrap bootstrap-icons`
+
+`ng serve`
+![img_61.png](img_61.png)
+#### &emsp;&emsp;&emsp;1.2 Installation et configuration de Bootstrap et Bootstrap Icons
+![img_62.png](img_62.png)
+#### &emsp;&emsp;&emsp;1.3 Création de la barre de navigation (Navbar)
+![img_63.png](img_63.png)
+![img_65.png](img_65.png)
+![img_64.png](img_64.png)
+
