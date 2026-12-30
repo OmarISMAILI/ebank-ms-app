@@ -27,9 +27,9 @@ public class EbankAIAgent {
                 .build();
     }
 
-    public String chat(String query, HttpSession session){
+    public String chat(String query, String conversationId){
         return chatClient.prompt(query)
-                .advisors(a->a.param(MemoryAdvisor.CONVERSATION_ID, session.getId()))
+                .advisors(a->a.param(MemoryAdvisor.CONVERSATION_ID, conversationId))
                 .call()
                 .content();
     }

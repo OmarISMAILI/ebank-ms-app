@@ -21,6 +21,6 @@ public class EbankChatBotController {
 
     @GetMapping(value = "/chat", produces = MediaType.TEXT_PLAIN_VALUE)
     public String chat(@RequestParam(name = "query", defaultValue = "Bonjour ") String query, HttpSession session){
-        return ebankAIAgent.chat(query, session);
+        return ebankAIAgent.chat(query, "web-"+session.getId());
     }
 }

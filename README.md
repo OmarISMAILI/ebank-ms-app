@@ -121,3 +121,17 @@ saveBankAccount
 
 #### &emsp;&emsp;&emsp;2.5 Exposer le chatbot via la Gateway
 ![img_50.png](img_50.png)
+
+### &emsp;3) Intégration de l'agent IA avec Discord
+#### &emsp;&emsp;&emsp;3.1 Création et configuration du bot Discord
+![img_52.png](img_52.png)
+
+Configuration du token dans application.properties
+![img_53.png](img_53.png)
+#### &emsp;&emsp;&emsp;3.2 Adaptation de la mémoire conversationnelle
+Remplacer
+HttpSession par un identifiant de conversation de type String.
+![img_54.png](img_54.png)
+
+#### &emsp;&emsp;&emsp;3.3 Test du bot Discord
+![img_51.png](img_51.png)
