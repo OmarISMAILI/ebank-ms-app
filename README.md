@@ -37,8 +37,10 @@ par ID
 #### &emsp;&emsp;&emsp;3.2 Configuration application.propreties
 ![img_14.png](img_14.png)
 #### &emsp;&emsp;&emsp;2.1 Test du routage statique
+
 Ebank-Service
 ![img_15.png](img_15.png)
+
 Customer-Service
 ![img_16.png](img_16.png)
 ### &emsp;4) Développement du microservice Discovery-Service
@@ -54,8 +56,10 @@ Customer-Service
 #### &emsp;&emsp;&emsp;5.2 Configuration du système de routage de manière dynamique
 ![img_21.png](img_21.png)
 #### &emsp;&emsp;&emsp;5.3 Test du routage dynamique
+
 Ebank-Service
 ![img_22.png](img_22.png)
+
 Customer-Service
 ![img_23.png](img_23.png)
 #### &emsp;&emsp;&emsp;5.4 Communication synchrone de Ebank-Service vers Customer-Service avec OpenFeign
@@ -80,17 +84,37 @@ Customer-Service
 ![img_32.png](img_32.png)
 
 ### &emsp;2) MCP
-#### &emsp;&emsp;&emsp;2.1 Rendre les microservices accessibles via MCP
-Customer-Service
+#### &emsp;&emsp;&emsp;2.1 Rendre customer-service accessible via MCP
 ![img_33.png](img_33.png)
-#### &emsp;&emsp;&emsp;2.1 EbankAIAgent comme client MCP 
+#### &emsp;&emsp;&emsp;2.2 EbankAIAgent comme client MCP 
 ![img_35.png](img_35.png)
-#### &emsp;&emsp;&emsp;2.1 Test MCP 
+#### &emsp;&emsp;&emsp;2.3 Test MCP 
+
 getAllCustomers
 ![img_36.png](img_36.png)
+
 saveCustomer
 ![img_39.png](img_39.png)
+
 getAllCustomers après ajout
 ![img_40.png](img_40.png)
+
 getCustomerById
 ![img_41.png](img_41.png)
+
+#### &emsp;&emsp;&emsp;2.3 System prompt
+![img_43.png](img_43.png)
+
+Test avec un prompt hors contexte
+![img_42.png](img_42.png)
+
+Test avec un prompt dans le contexte
+![img_45.png](img_45.png)
+#### &emsp;&emsp;&emsp;2.1 Rendre ebank-service accessible via MCP
+![img_47.png](img_47.png)
+
+getAllBankAccounts
+![img_48.png](img_48.png)
+
+saveBankAccount
+![img_49.png](img_49.png)

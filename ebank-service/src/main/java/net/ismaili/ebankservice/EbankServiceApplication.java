@@ -20,7 +20,7 @@ public class EbankServiceApplication {
     CommandLineRunner commandLineRunner(EbankService ebankService){
         return args -> {
             for (int i = 1; i <=3 ; i++) {
-                for (int j = 0; j < 5; j++) {
+                for (int j = 0; j < 2; j++) {
                     ebankService.saveBankAccount(BankAccount.builder()
                                     .type(Math.random()>0.5? "CURRENT-ACCOUNT":"SAVINGS-ACCOUNT")
                                     .balance(1000+Math.random()*60000)
