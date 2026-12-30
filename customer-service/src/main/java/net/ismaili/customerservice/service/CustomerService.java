@@ -2,6 +2,8 @@ package net.ismaili.customerservice.service;
 
 import net.ismaili.customerservice.entities.Customer;
 import net.ismaili.customerservice.repository.CustomerRepository;
+import org.springframework.ai.mcp.annotation.McpTool;
+import org.springframework.ai.mcp.annotation.McpToolParam;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -13,16 +15,18 @@ public class CustomerService {
     public CustomerService(CustomerRepository customerRepository) {
         this.customerRepository = customerRepository;
     }
-
+@McpTool(description = "Get all customers")
     public List<Customer> getAllCustomers(){
         return customerRepository.findAll();
     }
+    @McpTool(description = "find customer by id")
 
     public Customer findCustomerById(Long id){
         return customerRepository.findById(id).orElseThrow(()->new RuntimeException("Customer not found")) ;
     }
+    @McpTool(description = "Save a new customer")
 
-    public Customer saveCustomer(Customer customer){
+    public Customer saveCustomer(@McpToolParam(description = "The customer to save") Customer customer){
         return customerRepository.save(customer);
     }
 }

@@ -74,7 +74,23 @@ Customer-Service
 ![img_29.png](img_29.png)
 #### &emsp;&emsp;&emsp;1.2 EbankChatBotController
 ![img_30.png](img_30.png)
-#### &emsp;&emsp;&emsp;1.2 Gestion de la mémoire conversationnelle de l'agent IA (ChatMemory)
+#### &emsp;&emsp;&emsp;1.3 Gestion de la mémoire conversationnelle de l'agent IA (ChatMemory)
 ![img_31.png](img_31.png)
-#### &emsp;&emsp;&emsp;1.3 Test de la mémoire 
+#### &emsp;&emsp;&emsp;1.4 Test de la mémoire 
 ![img_32.png](img_32.png)
+
+### &emsp;2) MCP
+#### &emsp;&emsp;&emsp;2.1 Rendre les microservices accessibles via MCP
+Customer-Service
+![img_33.png](img_33.png)
+#### &emsp;&emsp;&emsp;2.1 EbankAIAgent comme client MCP 
+![img_35.png](img_35.png)
+#### &emsp;&emsp;&emsp;2.1 Test MCP 
+getAllCustomers
+![img_36.png](img_36.png)
+saveCustomer
+![img_39.png](img_39.png)
+getAllCustomers après ajout
+![img_40.png](img_40.png)
+getCustomerById
+![img_41.png](img_41.png)

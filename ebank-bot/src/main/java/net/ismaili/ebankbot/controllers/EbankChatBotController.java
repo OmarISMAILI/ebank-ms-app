@@ -1,6 +1,7 @@
 package net.ismaili.ebankbot.controllers;
 
 import jakarta.servlet.http.HttpSession;
+import net.ismaili.ebankbot.agents.EbankAIAgent;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
 import org.springframework.ai.chat.client.advisor.api.MemoryAdvisor;
@@ -10,19 +11,15 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class EbankChatBotController {
-    private ChatClient chatClient;
+    private EbankAIAgent ebankAIAgent;
 
-    public EbankChatBotController(ChatClient.Builder chatClient, ChatMemory chatMemory) {
-        this.chatClient = chatClient
-                .defaultAdvisors(MessageChatMemoryAdvisor.builder(chatMemory).build())
-                .build();
+    public EbankChatBotController(EbankAIAgent ebankAIAgent) {
+        this.ebankAIAgent = ebankAIAgent;
     }
+
 
     @GetMapping("/chat")
     public String chat(@RequestParam(name = "query", defaultValue = "Bonjour ") String query, HttpSession session){
-        return chatClient.prompt(query)
-                .advisors(a->a.param(MemoryAdvisor.CONVERSATION_ID, session.getId()))
-                .call()
-                .content();
+        return ebankAIAgent.chat(query, session);
     }
 }
