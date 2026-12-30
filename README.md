@@ -67,3 +67,10 @@ Customer-Service
 ![img_26.png](img_26.png)
 #### &emsp;&emsp;&emsp;6.2 Test du client par défaut
 ![img_27.png](img_27.png)
+
+## Partie 2
+### &emsp;1) Développement de l'agent IA basé sur Spring AI
+#### &emsp;&emsp;&emsp;1.1 Configuration d'application.properties (clé OpenAI, modèle gpt-4o et Ollama qwen3:4b-instruct)
+![img_29.png](img_29.png)
+#### &emsp;&emsp;&emsp;1.2 EbankChatBotController
+![img_30.png](img_30.png)
